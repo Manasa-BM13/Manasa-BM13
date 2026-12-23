@@ -24,18 +24,25 @@ I'm an MCA graduate interested in software development and building practical ap
 - **Other:** OpenCV
 
 ## Featured Project
+## My Projects
 
-### SmartExam – Online Examination System with Face Detection
+### 1. SmartExam – Online Examination System with Face Detection
+- Online examination platform with student and admin dashboards.
+- MCQ exams, automatic scoring and webcam-based face detection.
+- **Technologies:** Python, Flask, MySQL, HTML, CSS, JavaScript, OpenCV.
+- [View Project](https://github.com/Manasa-BM13/SmartExam-Online-Examination-System)
 
-- Student and Admin login
-- Online MCQ examinations
-- Automatic score calculation
-- Webcam-based face detection
-- Admin results dashboard
+### 2. HotelEase – Hotel Booking and Support Ticket System
+- Hotel booking management and customer support ticket system.
+- Booking cancellation and refund request management.
+- **Technologies:** Python, Flask, MySQL, HTML, CSS, JavaScript.
 
-**Technologies:** Python, Flask, MySQL, HTML, CSS, JavaScript, OpenCV
+### 3. JobPortal – Job Search Platform
+- Job search and application management platform.
+- **Technologies:** HTML, CSS, JavaScript.
 
-[View SmartExam Project](https://github.com/Manasa-BM13/SmartExam-Online-Examination-System)
+
+
 
 ## Connect With Me
 
